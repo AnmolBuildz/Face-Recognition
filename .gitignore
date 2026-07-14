@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+TestCase_Dataset/
+employee_details.json
