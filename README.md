@@ -47,18 +47,27 @@ Copy the example file and fill in your actual values:
 cp .env.example .env
 ```
 Then edit `.env` with your MySQL credentials and (optional) ESP32-CAM IP:
+
 DB_HOST=127.0.0.1
+
 DB_PORT=3306
+
 DB_USER=root
+
 DB_PASSWORD=your_mysql_password
+
 DB_NAME=attendance_system
+
 ESP32_IP=your_esp32_ip_address
 
 ### 5. Add face images
 Create a `TestCase_Dataset/` folder in the project root and add one photo 
 per person, named after them:
+
 TestCase_Dataset/
+
 ├── John_Doe.jpg
+
 ├── Jane_Smith.jpg
 
 ### 6. Run the system
